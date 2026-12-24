@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "website-checks",
+  "version": "1.0.0",
+  "description": "Check any website live from your AI assistant: is it down, SSL, DNS, redirects, domain expiry, who hosts it, SPF/DKIM/DMARC, page SEO and AI readiness. Read only, no key.",
+  "author": {
+    "name": "ArabyHost",
+    "email": "support@arabyhost.com",
+    "url": "https://arabyhost.com/en/"
+  },
+  "homepage": "https://arabyhost.com/en/guides/check-website-with-ai/",
+  "repository": "https://github.com/arabyhost/website-checks-mcp",
+  "license": "MIT",
+  "keywords": [
+    "website-checker",
+    "ssl",
+    "dns",
+    "uptime",
+    "whois",
+    "dmarc",
+    "seo",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ArabyHost Website Checks",
+        "shortDescription": "Find out what is wrong with a website",
+        "longDescription": "Nine live checks of any public website or domain: uptime, SSL certificate, DNS propagation, redirects and security headers, registration and expiry, hosting provider, email records, on-page SEO and AI readiness. Read only: no account and no key.",
+        "developerName": "ArabyHost",
+        "category": "Developer Tools",
+        "websiteURL": "https://arabyhost.com/en/guides/check-website-with-ai/",
+        "privacyPolicyURL": "https://arabyhost.com/en/legal/privacy/",
+        "termsOfServiceURL": "https://arabyhost.com/en/legal/terms/",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

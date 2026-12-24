@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.arabyhost/website-checks",
+  "title": "ArabyHost Website Checks",
+  "description": "Check any site live: uptime, SSL, DNS, headers, WHOIS, host, SPF/DMARC, SEO, AI readiness. No key.",
+  "websiteUrl": "https://arabyhost.com/en/guides/check-website-with-ai/",
+  "repository": {
+    "url": "https://github.com/arabyhost/website-checks-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://panel.arabyhost.com/mcp/website-checks"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "website-checks": {
+      "url": "https://panel.arabyhost.com/mcp/website-checks"
+    }
+  }
+}

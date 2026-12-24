@@ -1,0 +1,10 @@
+{
+  "name": "website-checks",
+  "version": "1.0.0",
+  "description": "Check any website live from your AI assistant: is it down, SSL, DNS, redirects, domain expiry, who hosts it, SPF/DKIM/DMARC, page SEO and AI readiness. Read only, no key.",
+  "mcpServers": {
+    "website-checks": {
+      "httpUrl": "https://panel.arabyhost.com/mcp/website-checks"
+    }
+  }
+}

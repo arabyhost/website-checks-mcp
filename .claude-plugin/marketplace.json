@@ -1,0 +1,35 @@
+{
+  "name": "arabyhost-checks",
+  "owner": {
+    "name": "ArabyHost",
+    "email": "support@arabyhost.com"
+  },
+  "metadata": {
+    "description": "Live website checks for AI assistants, from ArabyHost."
+  },
+  "plugins": [
+    {
+      "name": "website-checks",
+      "source": "./",
+      "description": "Check any website live from your AI assistant: is it down, SSL, DNS, redirects, domain expiry, who hosts it, SPF/DKIM/DMARC, page SEO and AI readiness. Read only, no key.",
+      "version": "1.0.0",
+      "author": {
+        "name": "ArabyHost"
+      },
+      "homepage": "https://arabyhost.com/en/guides/check-website-with-ai/",
+      "repository": "https://github.com/arabyhost/website-checks-mcp",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "website-checker",
+        "ssl",
+        "dns",
+        "uptime",
+        "whois",
+        "dmarc",
+        "seo",
+        "mcp"
+      ]
+    }
+  ]
+}
