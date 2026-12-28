@@ -92,7 +92,7 @@ A Python example with no dependencies is in [examples/check.py](examples/check.p
 
 ## What it sends
 
-A call carries the site to check, and the record type or DKIM selector when given. It does not send your conversation or your files, and it needs no account. How ArabyHost handles data: [privacy policy](https://arabyhost.com/en/legal/privacy/).
+A call carries the site to check, and the record type or DKIM selector when given. Nothing else, and no account is needed. How ArabyHost handles data: [privacy policy](https://arabyhost.com/en/legal/privacy/).
 
 ## About ArabyHost
 
